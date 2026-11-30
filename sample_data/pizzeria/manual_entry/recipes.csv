@@ -1,0 +1,42 @@
+menu_item,ingredient,quantity_per_serving,unit,yield_pct,waste_allowance_pct
+Margherita Pizza,Pizza Dough Ball (14in),1,each,100,3
+Margherita Pizza,Pizza Sauce,4,fl oz,100,2
+Margherita Pizza,Mozzarella,8,oz,100,2
+Margherita Pizza,Fresh Basil,0.3,oz,80,5
+Pepperoni Pizza,Pizza Dough Ball (14in),1,each,100,3
+Pepperoni Pizza,Pizza Sauce,4,fl oz,100,2
+Pepperoni Pizza,Mozzarella,8,oz,100,2
+Pepperoni Pizza,Pepperoni,4,oz,100,1
+Supreme Pizza,Pizza Dough Ball (14in),1,each,100,3
+Supreme Pizza,Pizza Sauce,4,fl oz,100,2
+Supreme Pizza,Mozzarella,8,oz,100,2
+Supreme Pizza,Pepperoni,2,oz,100,1
+Supreme Pizza,Italian Sausage,3,oz,90,2
+Supreme Pizza,Bell Peppers,2,oz,85,4
+Supreme Pizza,Mushrooms,2,oz,90,4
+Supreme Pizza,Red Onion,1.5,oz,88,3
+BBQ Chicken Pizza,Pizza Dough Ball (14in),1,each,100,3
+BBQ Chicken Pizza,BBQ Sauce,3,fl oz,100,2
+BBQ Chicken Pizza,Mozzarella,7,oz,100,2
+BBQ Chicken Pizza,Chicken Breast,4,oz,75,3
+BBQ Chicken Pizza,Red Onion,1.5,oz,88,3
+Veggie Pizza,Pizza Dough Ball (14in),1,each,100,3
+Veggie Pizza,Pizza Sauce,4,fl oz,100,2
+Veggie Pizza,Mozzarella,7,oz,100,2
+Veggie Pizza,Bell Peppers,2,oz,85,4
+Veggie Pizza,Mushrooms,2,oz,90,4
+Veggie Pizza,Black Olives,1.5,oz,100,1
+Veggie Pizza,Red Onion,1.5,oz,88,3
+Cheese Slice,Pizza Dough Ball (14in),0.125,each,100,3
+Cheese Slice,Pizza Sauce,0.5,fl oz,100,2
+Cheese Slice,Mozzarella,1,oz,100,2
+Garlic Knots,Pizza Dough Ball (14in),0.5,each,100,3
+Garlic Knots,Butter,0.5,oz,100,1
+Garlic Knots,Fresh Garlic,0.25,oz,85,3
+Garlic Knots,Parmesan,0.25,oz,100,1
+Buffalo Wings (10 pc),Bone-in Wings,1.1,lb,100,3
+Buffalo Wings (10 pc),Buffalo Sauce,2,fl oz,100,2
+Caesar Salad,Romaine Lettuce,5,oz,85,6
+Caesar Salad,Parmesan,0.5,oz,100,1
+Tiramisu,Tiramisu (prepared tray portion),1,each,100,2
+Fountain Soda,Soda Syrup (BIB),2,fl oz,100,1

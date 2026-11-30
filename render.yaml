@@ -1,0 +1,36 @@
+services:
+  - type: web
+    name: foodsavo-api
+    runtime: python
+    rootDir: backend
+    startCommand: gunicorn -w 1 -k uvicorn.workers.UvicornWorker --timeout 60 --access-logfile - wsgi:app
+    buildCommand: pip install -r requirements.txt
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.11.5"
+      - key: ENVIRONMENT
+        value: production
+      - key: DATABASE_URL
+        sync: false   # Set this manually in the Render dashboard → your Neon URL
+      - key: JWT_SECRET
+        generateValue: true
+      - key: JWT_EXPIRY_HOURS
+        value: "24"
+      - key: ALLOWED_ORIGINS
+        value: "https://foodsavo.com,https://www.foodsavo.com"
+      - key: TRIAL_DAYS
+        value: "14"
+      - key: MODEL_PATH
+        value: ml_model.pkl
+      - key: AWS_ACCESS_KEY_ID
+        sync: false   # Set in Render dashboard → Neon Object Storage key
+      - key: AWS_SECRET_ACCESS_KEY
+        sync: false   # Set in Render dashboard → Neon Object Storage secret
+      - key: AWS_ENDPOINT_URL_S3
+        sync: false   # Set in Render dashboard → Neon S3 endpoint
+      - key: AWS_REGION
+        value: "us-east-2"
+      - key: NEON_STORAGE_BUCKET
+        value: "assets"
+      - key: NEON_REALTIME_SECRET
+        sync: false   # Set in Render dashboard → Neon Realtime secret

@@ -1,0 +1,12 @@
+dish_name,category,selling_price,cost_per_serving,serving_size
+Margherita Pizza,main,14.0,3.6,16
+Pepperoni Pizza,main,16.0,4.4,18
+Supreme Pizza,main,18.0,5.6,22
+BBQ Chicken Pizza,main,17.0,5.1,20
+Veggie Pizza,main,15.0,4.2,18
+Cheese Slice,main,3.99,0.9,6
+Garlic Knots,side,6.0,1.2,8
+Buffalo Wings (10 pc),side,13.0,4.8,14
+Caesar Salad,side,9.0,2.6,8
+Tiramisu,dessert,7.5,2.3,5
+Fountain Soda,beverage,2.99,0.4,16

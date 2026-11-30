@@ -1,0 +1,21 @@
+name,unit,current_stock,reorder_level,avg_daily_usage,unit_cost,supplier
+Pizza Dough Ball (14in),each,769.0,626.5,179.01,0.62,Gordon Food Service
+Pizza Sauce,gal,34.7,19.4,4.31,11.5,Sysco
+Mozzarella,lb,554.4,271.4,77.54,3.95,Sysco
+Fresh Basil,lb,3.7,1.9,0.75,14.0,Midwest Produce Co
+Pepperoni,lb,139.7,77.5,17.21,5.8,Sysco
+Italian Sausage,lb,38.7,18.7,5.34,4.1,Gordon Food Service
+Bell Peppers,lb,28.4,15.8,6.31,1.9,Midwest Produce Co
+Mushrooms,lb,21.1,14.9,5.96,2.6,Midwest Produce Co
+Red Onion,lb,26.0,17.2,6.89,0.95,Midwest Produce Co
+BBQ Sauce,gal,4.6,2.3,0.51,13.5,Sysco
+Chicken Breast,lb,44.7,25.9,7.39,3.35,Gordon Food Service
+Black Olives,lb,12.1,6.9,1.53,3.2,Sysco
+Butter,lb,6.7,4.8,1.08,3.8,Sysco
+Fresh Garlic,lb,4.3,1.6,0.65,4.5,Midwest Produce Co
+Parmesan,lb,6.5,4.2,0.93,7.2,Sysco
+Bone-in Wings,lb,48.3,78.3,22.36,2.85,Gordon Food Service
+Buffalo Sauce,gal,2.1,1.4,0.31,15.0,Sysco
+Romaine Lettuce,lb,8.3,12.2,4.89,1.7,Midwest Produce Co
+Tiramisu (prepared tray portion),each,70.2,49.4,10.98,1.55,Sweet Street Desserts
+Soda Syrup (BIB),gal,13.0,7.4,1.34,24.0,Coca-Cola Distributor
